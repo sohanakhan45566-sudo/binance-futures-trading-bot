@@ -1,0 +1,5 @@
+2026-07-03 09:20:18,818 - trading_bot - INFO - Binance Futures Testnet client initialized.
+2026-07-03 09:20:18,820 - trading_bot - INFO - Placing MARKET order: BUY 0.001 BTCUSDT
+2026-07-03 09:20:22,521 - trading_bot - ERROR - Binance API error: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-07-03 09:38:36,974 - trading_bot - INFO - MOCK ORDER placed: {'orderId': 33235395, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.001', 'price': '0.00', 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '61148.3', 'time': 1783096716974, 'updateTime': 1783096716974}
+2026-07-03 09:39:51,058 - trading_bot - INFO - MOCK ORDER placed: {'orderId': 80955347, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.001', 'price': '65000.0', 'status': 'NEW', 'executedQty': '0.000', 'avgPrice': '0.00', 'time': 1783096791058, 'updateTime': 1783096791058}
